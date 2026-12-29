@@ -1,6 +1,12 @@
 # AgentTodo priority
 
-Compare three implementations of a task priority rule. Start at [Python score](python/agenttodo_priority.py), [Go Score](go/priority.go) or [C# PrioritySubject.Score](csharp/Native/PrioritySubject.cs). Each receives the original JSON bytes so it can detect duplicate fields and invalid integer spellings before scoring.
+Compare three implementations of a task priority rule. Start at [Python score](src/python/agenttodo_priority.py), [Go Score](src/go/priority.go) or [C# PrioritySubject.Score](src/csharp/Native/PrioritySubject.cs). Each receives the original JSON bytes so it can detect duplicate fields and invalid integer spellings before scoring.
+
+## Source layout
+
+Keep each implementation and its native build files under `src/<language>/`. Keep shared specifications, fixtures and verification tools outside the language directories.
+
+From the repository root, build the C# adapter with `dotnet build src/csharp/Adapter` and the Go packages with `(cd src/go && go build ./...)`. Python sources are in [src/python/](src/python/).
 
 ## Read the calculation
 
